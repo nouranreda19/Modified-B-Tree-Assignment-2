@@ -1,0 +1,21 @@
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+
+# Build directories
+build/
+cmake-build-*/
+
+# Binary data files
+*.dat
+*.bin
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
